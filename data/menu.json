@@ -1,0 +1,176 @@
+{
+  "restaurant": {
+    "name": "Sabor & Brasa",
+    "whatsapp": "+258834353353",
+    "currency": "MT",
+    "announcement": {
+      "pt": "Feito com cuidado. Servido com paixão.",
+      "en": "Made with care. Served with passion."
+    }
+  },
+  "categories": [
+    {
+      "id": "all",
+      "name": {
+        "pt": "Todos",
+        "en": "All"
+      }
+    },
+    {
+      "id": "starters",
+      "name": {
+        "pt": "Entradas",
+        "en": "Starters"
+      }
+    },
+    {
+      "id": "mains",
+      "name": {
+        "pt": "Pratos principais",
+        "en": "Main courses"
+      }
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "pt": "Bebidas",
+        "en": "Drinks"
+      }
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "pt": "Sobremesas",
+        "en": "Desserts"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "category": "starters",
+      "price": 450,
+      "image": "https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Bruschetta da casa",
+        "en": "House bruschetta"
+      },
+      "description": {
+        "pt": "Pão artesanal, tomate fresco, manjericão e azeite.",
+        "en": "Artisan bread, fresh tomato, basil and olive oil."
+      }
+    },
+    {
+      "id": "p2",
+      "category": "starters",
+      "price": 650,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Salada mediterrânea",
+        "en": "Mediterranean salad"
+      },
+      "description": {
+        "pt": "Folhas frescas, legumes da época e molho da casa.",
+        "en": "Fresh greens, seasonal vegetables and house dressing."
+      }
+    },
+    {
+      "id": "p3",
+      "category": "mains",
+      "price": 1250,
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Frango grelhado",
+        "en": "Grilled chicken"
+      },
+      "description": {
+        "pt": "Frango marinado, grelhado no ponto e acompanhado de arroz.",
+        "en": "Marinated grilled chicken served with rice."
+      }
+    },
+    {
+      "id": "p4",
+      "category": "mains",
+      "price": 1650,
+      "image": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Bife à casa",
+        "en": "House steak"
+      },
+      "description": {
+        "pt": "Bife suculento com batatas rústicas e legumes.",
+        "en": "Juicy steak with rustic potatoes and vegetables."
+      }
+    },
+    {
+      "id": "p5",
+      "category": "mains",
+      "price": 1450,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Pizza especial",
+        "en": "Special pizza"
+      },
+      "description": {
+        "pt": "Massa fina, queijo, tomate e ingredientes seleccionados.",
+        "en": "Thin crust, cheese, tomato and selected toppings."
+      }
+    },
+    {
+      "id": "p6",
+      "category": "drinks",
+      "price": 250,
+      "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Limonada fresca",
+        "en": "Fresh lemonade"
+      },
+      "description": {
+        "pt": "Limão acabado de espremer, hortelã e gelo.",
+        "en": "Freshly squeezed lemon, mint and ice."
+      }
+    },
+    {
+      "id": "p7",
+      "category": "drinks",
+      "price": 300,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Sumo natural",
+        "en": "Fresh juice"
+      },
+      "description": {
+        "pt": "Sumo natural preparado diariamente. Consulte os sabores.",
+        "en": "Fresh juice prepared daily. Ask for available flavours."
+      }
+    },
+    {
+      "id": "p8",
+      "category": "desserts",
+      "price": 500,
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Taça de gelado",
+        "en": "Ice cream bowl"
+      },
+      "description": {
+        "pt": "Selecção de gelados com cobertura à escolha.",
+        "en": "Ice cream selection with your choice of topping."
+      }
+    },
+    {
+      "id": "p9",
+      "category": "desserts",
+      "price": 550,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85",
+      "name": {
+        "pt": "Bolo de chocolate",
+        "en": "Chocolate cake"
+      },
+      "description": {
+        "pt": "Bolo húmido de chocolate, feito na nossa cozinha.",
+        "en": "Rich chocolate cake, made in our kitchen."
+      }
+    }
+  ]
+}

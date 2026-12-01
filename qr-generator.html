@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador QR Code | GlyMark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:#f7f5ef;color:#20201c;font-family:"DM Sans",Arial,sans-serif;display:grid;place-items:center;padding:24px}
+    .panel{width:min(100%,520px);background:#fffefa;padding:38px;border:1px solid #e8e5dc}
+    .brand{font:700 12px "Playfair Display",Georgia,serif;letter-spacing:2px}.brand span{color:#c7a66a}
+    h1{font:600 34px "Playfair Display",Georgia,serif;margin:25px 0 8px}p{color:#77766e;font-size:13px;line-height:1.7}
+    label{display:block;margin:25px 0 8px;font-size:11px;font-weight:700}
+    input{width:100%;padding:14px;border:1px solid #e8e5dc;background:#fffefa;font:13px "DM Sans",Arial}
+    button{margin-top:14px;padding:14px 18px;background:#69724c;color:white;border:0;font-weight:700;font-size:12px;cursor:pointer}
+    #qrcode{margin:25px auto 0;width:220px;min-height:20px;display:grid;place-items:center}
+    #qrcode img{max-width:100%;height:auto}
+    .hint{font-size:11px;margin-top:20px}.back{display:inline-block;margin-top:24px;font-size:12px;color:#69724c}
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <div class="brand">GLYMARK <span>✳</span> QR MENU</div>
+    <h1>Gerar QR Code</h1>
+    <p>Cola o endereço público do menu para gerar um código que os clientes podem ler com a câmara do telemóvel.</p>
+    <label for="menuUrl">ENDEREÇO PÚBLICO DO MENU</label>
+    <input id="menuUrl" type="url" placeholder="https://teusite.com/menu/" autocomplete="url">
+    <button id="generateButton" type="button">Gerar QR Code</button>
+    <div id="qrcode" aria-live="polite"></div>
+    <p class="hint">Nota: o endereço tem de estar publicado na internet. Um endereço localhost só funciona no teu próprio computador.</p>
+    <a class="back" href="index.html">← Voltar ao menu de demonstração</a>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    const input = document.getElementById("menuUrl");
+    const output = document.getElementById("qrcode");
+    document.getElementById("generateButton").addEventListener("click", function () {
+      const value = input.value.trim();
+      output.innerHTML = "";
+      if (!value) { alert("Introduz o endereço público do menu."); return; }
+      try { new URL(value); } catch (error) { alert("Introduz um endereço válido, começando por https://"); return; }
+      if (!/^https?:\/\//i.test(value)) { alert("O endereço deve começar por http:// ou https://"); return; }
+      if (typeof QRCode === "undefined") { alert("Não foi possível carregar o gerador. Verifica a ligação à internet."); return; }
+      new QRCode(output, { text: value, width: 220, height: 220, colorDark: "#20201c", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.H });
+    });
+  </script>
+</body>
+</html>

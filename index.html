@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Consulte o menu do restaurante Sabor & Brasa.">
+  <title>Sabor & Brasa | Menu Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement" id="announcement">Feito com cuidado. Servido com paixão.</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Sabor & Brasa - início">
+      <span class="brand-mark">S<span>&</span>B</span>
+      <span class="brand-copy"><strong>SABOR <i>&</i> BRASA</strong><small>RESTAURANTE</small></span>
+    </a>
+    <div class="header-actions">
+      <button class="language-switch" id="languageToggle" type="button" aria-label="Mudar idioma">EN</button>
+      <a class="header-whatsapp" id="headerWhatsapp" href="#" target="_blank" rel="noopener">
+        <span class="whatsapp-icon">✆</span><span data-i18n="contact">Contactar</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">COZINHA COM IDENTIDADE</span>
+        <h1 data-i18n="heroTitle">Uma experiência<br><em>cheia de sabor.</em></h1>
+        <p data-i18n="heroText">Ingredientes seleccionados, receitas especiais e momentos que merecem ser partilhados.</p>
+        <a class="hero-link" href="#menu"><span data-i18n="exploreMenu">Explorar o menu</span><span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Prato especial do restaurante"></div>
+      <div class="hero-stamp"><span>FRESH</span><strong>✳</strong><span>FLAVOUR</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow" data-i18n="ourMenu">A NOSSA SELECÇÃO</span>
+          <h2 data-i18n="menuTitle">Descubra o menu</h2>
+        </div>
+        <p data-i18n="menuSubtitle">Escolha o seu próximo momento favorito.</p>
+      </div>
+
+      <div class="menu-toolbar">
+        <div class="category-list" id="categoryList" aria-label="Categorias do menu"></div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Pesquisar no menu..." data-i18n-placeholder="searchPlaceholder">
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menuGrid" aria-live="polite">
+        <p class="loading" data-i18n="loading">A preparar o menu...</p>
+      </div>
+      <p class="empty-state hidden" id="emptyState" data-i18n="empty">Não encontrámos produtos. Experimente outra pesquisa.</p>
+    </section>
+
+    <section class="visit-banner">
+      <div>
+        <span class="eyebrow" data-i18n="visitEyebrow">ESTAMOS À SUA ESPERA</span>
+        <h2 data-i18n="visitTitle">A mesa está pronta.</h2>
+        <p data-i18n="visitText">Fale connosco para informações, reservas ou pedidos.</p>
+      </div>
+      <a class="button-light" id="visitWhatsapp" href="#" target="_blank" rel="noopener"><span data-i18n="talkWhatsapp">Falar pelo WhatsApp</span> <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">SABOR <i>&</i> BRASA</div>
+    <p data-i18n="footerText">Boa comida. Boas conversas. Bons momentos.</p>
+    <small>Digital menu by <strong>GlyMark</strong></small>
+  </footer>
+
+  <a class="floating-whatsapp" id="floatingWhatsapp" href="#" target="_blank" rel="noopener" aria-label="Contactar pelo WhatsApp">✆</a>
+  <script src="js/app.js"></script>
+</body>
+</html>
