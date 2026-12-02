@@ -71,3 +71,13 @@ Cada restaurante deve ter um endereço próprio ou uma rota própria. Para o pri
 - v1.2: painel de administração para editar produtos e preços.
 - v1.3: vários restaurantes numa única plataforma.
 - v2.0: gestão de pedidos, estatísticas e subscrições.
+
+
+## Funcionalidades adicionadas na versão 1.1
+
+- WhatsApp de demonstração configurado para `+258 834 353 353`.
+- Mensagem inicial de WhatsApp configurada em português e inglês.
+- Botão de avaliação do Google configurado para o estabelecimento de demonstração 19&19 Pool Bar.
+- Os dados de WhatsApp e o link de avaliação podem ser alterados em `data/menu.json` para cada cliente.
+
+**Nota:** o link de avaliação incluído é apenas para demonstração. Antes de entregar o menu a um restaurante, substitua-o pelo link oficial de avaliação desse estabelecimento.

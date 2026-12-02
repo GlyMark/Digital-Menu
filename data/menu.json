@@ -1,12 +1,17 @@
 {
   "restaurant": {
     "name": "Sabor & Brasa",
-    "whatsapp": "+258834353353",
+    "whatsapp": "258834353353",
     "currency": "MT",
     "announcement": {
       "pt": "Feito com cuidado. Servido com paixão.",
       "en": "Made with care. Served with passion."
-    }
+    },
+    "whatsappMessage": {
+      "pt": "Olá! Vi o vosso menu digital e gostaria de fazer um pedido. Podem ajudar-me?",
+      "en": "Hello! I saw your digital menu and would like to place an order. Can you help me?"
+    },
+    "googleReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJvRFSxFuL5h4Rh1TaufGSfwg"
   },
   "categories": [
     {
