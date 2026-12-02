@@ -81,3 +81,8 @@ Cada restaurante deve ter um endereço próprio ou uma rota própria. Para o pri
 - Os dados de WhatsApp e o link de avaliação podem ser alterados em `data/menu.json` para cada cliente.
 
 **Nota:** o link de avaliação incluído é apenas para demonstração. Antes de entregar o menu a um restaurante, substitua-o pelo link oficial de avaliação desse estabelecimento.
+
+
+## Correcção 1.1.1
+
+- O botão de avaliação do Google já inclui o link directamente no HTML como destino inicial, evitando que fique em `#` caso o JavaScript não actualize o atributo.
